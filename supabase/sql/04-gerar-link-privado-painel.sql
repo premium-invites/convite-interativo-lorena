@@ -3,8 +3,8 @@
 -- ATENÇÃO: executar novamente revoga o link anterior (gera nova chave).
 -- Guarde o link retornado e envie SOMENTE à cliente. Não adicione ao site público.
 WITH parametros AS (
-  SELECT 'cliente-exemplo-2027'::text AS evento_id,        -- EDITE
-         'convite-interativo-NOME-REPOSITORIO'::text AS repositorio -- EDITE
+  SELECT 'lorena-10-04-2027'::text AS evento_id,        -- EDITE
+         'convite-interativo-lorena'::text AS repositorio -- EDITE
 ), segredo AS (
   SELECT encode(extensions.gen_random_bytes(32),'hex') AS token
 ), cadastro AS (
