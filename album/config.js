@@ -12,12 +12,12 @@ window.ALBUM_CONFIG = {
   bucketOriginais: "originais-eventos", // fotos originais PRIVADAS
 
   // EDITE O IDENTIFICADOR (igual ao da política SQL e exclusivo por cliente)
-  eventoId: "cliente-exemplo-2027",
+  eventoId: "lorena-10-04-2027",
 
   // EDITE TEXTOS DESTE ÁLBUM
   evento: {
-    titulo: "Álbum Online",
-    subtitulo: "Nome da Cliente • XV",
+    titulo: "Álbum de Memórias",
+    subtitulo: "Lorena • XV",
     chamada: "Compartilhe seus momentos!"
   },
 
