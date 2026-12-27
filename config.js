@@ -1,14 +1,14 @@
 window.CONFIG = {
   "nome": "Lorena",
   "idade": "15 anos",
-  "dataEvento": "2027-03-13T19:00:00-03:00",
-  "local": "Uni Festa — Rua Inácia Olímpia de Moraes, 70 — Remédios, Osasco/SP",
+  "dataEvento": "2027-04-10T19:00:00-03:00",
+  "local": "Chácara Fernandes",
   "whatsapp": {
-    "numero": "5511945321581",
+    "numero": "",
     "mensagem": "Olá, gostaria de confirmar minha presença no aniversário da Lorena.",
     "mensagemRecusa": "Olá! Agradeço pelo convite, mas infelizmente não poderei comparecer ao aniversário da Lorena."
   },
-  "mapa": "https://maps.google.com/maps/search/Vila%20dos%20rem%C3%A9dios%20osasco/@-23.51439531,-46.75859206,17z?hl=pt-BR",
+  "mapa": "https://www.google.com/maps/place/Ch%C3%A1cara+Fernandes/@-22.5530549,-47.3602608,17z/data=!3m1!4b1!4m6!3m5!1s0x94c88762570cc835:0xe278404348d215d1!8m2!3d-22.5530549!4d-47.3602608!16s%2Fg%2F11vkdr938j?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
   "contatoStudio": {
     "numero": "5588988692212",
     "mensagem": "Olá, vim pelo convite da Lorena e gostaria de conhecer os convites da Premium Invites."
@@ -21,19 +21,19 @@ window.CONFIG = {
     "localizacao": true,
     "manual": true,
     "dresscode": true,
-    "presentes": false,
-    "pix": false,
+    "presentes": true,
+    "pix": true,
     "contagem": false
   },
   "album": {
     "ativo": false
   },
   "confirmacao": {
-    "usarListaSupabase": false
+    "usarListaSupabase": true
   },
   "fluxo": {
-    "confirmacaoVisual": true,
-    "localizacaoVisual": true
+    "confirmacaoVisual": false,
+    "localizacaoVisual": false
   },
   "principal": {
     "layout": "manual",
