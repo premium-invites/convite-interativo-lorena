@@ -17,20 +17,20 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Ana Guilhermina",
+  nome: "Lorena",
   idade: "XV",
-  dataEvento: "2027-02-19T21:00:00-04:00", // ISO com fuso do local do evento
-  local: "STELATA — Buffet Leila Malouf",
+  dataEvento: "2027-04-10T19:00:00-04:00", // ISO com fuso do local do evento
+  local: "Chácara Fernandes",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
     numero: "", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
     mensagem: "Olá! Gostaria de confirmar minha presença."
   },
-  mapa: "https://maps.app.goo.gl/BBmwXiEGqV86evfm6?g_st=iw", // URL completa do Google Maps
+  mapa: "https://www.google.com/maps/place/Ch%C3%A1cara+Fernandes/@-22.5530549,-47.3602608,17z/data=!3m1!4b1!4m6!3m5!1s0x94c88762570cc835:0xe278404348d215d1!8m2!3d-22.5530549!4d-47.3602608!16s%2Fg%2F11vkdr938j?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
   contatoStudio: {
     numero: "5588988692212", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá, vim pelo convite da Ana Guilhermina e gostaria de conhecer os convites da Premium Invites."
+    mensagem: "Olá, vim pelo convite da Lorena e gostaria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
@@ -47,12 +47,12 @@ window.CONFIG = {
     pausarMusicaEmSegundoPlano: true,
     retomarMusicaAoVoltar: true,
     preservarEstadoDoConvite: true,
-    repetirAnimacaoAoVoltar: false
+    repetirAnimacaoAoVoltar: true
   },
 
   confirmacao: {
     usarListaSupabase: true,  // TROQUE APENAS ESTE true/false PARA ALTERNAR O MODO
-    eventoId: "ana-guilhermina-19-02-2027",  // deve corresponder a rsvp_eventos.evento_id
+    eventoId: "lorena-10-04-2027",  // deve corresponder a rsvp_eventos.evento_id
     supabaseUrl: "https://fzmwqtfcjxqmblraoxoc.supabase.co",  // MESMO PROJETO do Premium Invites
     supabasePublishableKey: "sb_publishable_jahCYyiTSKOCXw9vhEwfkA_oizjGWw5", // publicável; nunca chave secreta
     funcao: "rsvp-v18",             // nome da Edge Function publicada no Supabase
