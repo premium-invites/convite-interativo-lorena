@@ -138,8 +138,11 @@ window.CONFIG = {
   },
 
   // 8. PIX (botão em tela de presentes ou na página principal)
-  pix: {left:25.0,top:73.65,width:50.0,height:4.43},
-
+  pix: {
+    chave: "53415557839", // chave informada pela cliente
+    tela: "presentes-02", // "presentes" ou "principal"
+    texto: "Copiar chave Pix"
+  },
   // 9. MÚSICA E VÍDEO
   midia: {
     volume: 0.5,
