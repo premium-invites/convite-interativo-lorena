@@ -4,8 +4,8 @@
 -- ANTES de ativar, configure os secrets RESEND_API_KEY e RSVP_EMAIL_FROM no Supabase.
 DO $configurar_email$
 DECLARE
-  v_evento text := 'cliente-exemplo-2027'; -- EDITE: mesmo eventoId do config.js
-  v_nome text := 'Nome da Cliente';           -- EDITE: nome no assunto do e-mail
+  v_evento text := 'lorena-10-04-2027'; -- EDITE: mesmo eventoId do config.js
+  v_nome text := 'Lorena';           -- EDITE: nome no assunto do e-mail
   v_ativo boolean := false;                  -- EDITE: true ENVIA / false NÃO ENVIA
   v_destino text := NULL;                    -- EDITE: 'cliente@email.com' em minúsculas
   v_excel boolean := true;                     -- true anexa a lista atualizada Excel (.xlsx); false só resumo
