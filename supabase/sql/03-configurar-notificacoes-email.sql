@@ -5,7 +5,7 @@
 DO $configurar_email$
 DECLARE
   v_evento text := 'lorena-10-04-2027'; -- EDITE: mesmo eventoId do config.js
-  v_nome text := 'Lorena';           -- EDITE: nome no assunto do e-mail
+  v_nome text := 'Confirmação de presença | Lorena 15 Anos';           -- EDITE: nome no assunto do e-mail
   v_ativo boolean := false;                  -- EDITE: true ENVIA / false NÃO ENVIA
   v_destino text := NULL;                    -- EDITE: 'cliente@email.com' em minúsculas
   v_excel boolean := true;                     -- true anexa a lista atualizada Excel (.xlsx); false só resumo
