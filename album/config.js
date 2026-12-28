@@ -43,5 +43,5 @@ window.ALBUM_CONFIG = {
 
   // IMPORTANTE: este modelo é apenas para TESTES enquanto uploads forem anônimos.
   // Não basta desligar o aviso para torná-lo seguro para fotos reais.
-  modoTeste: true
+  modoTeste: false
 };
